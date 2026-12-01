@@ -45,7 +45,7 @@ mv "$EXTRACT_DIR/fonts" ~/.local/share
 # ============================================
 # Install xfce4-panel plugin
 # ============================================
-sudo apt install -y xfce4-docklike-plugin xfce4-panel-profiles
+sudo apt install -y xfce4-docklike-plugin xfce4-panel-profiles libxapp-gtk3-module
 
 if [ -f ~/.config/gtk-3.0 ]; then
   rm ~/.config/gtk-3.0
