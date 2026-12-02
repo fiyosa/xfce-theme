@@ -82,7 +82,8 @@ configuration {
 @theme "$HOME/.local/share/rofi/themes/rounded-blue-dark.rasi"
 EOF
 
-xfconf-query -c xfce4-keyboard-shortcuts -p "/commands/custom/<Primary>space" -n -t string -s "rofi -show drun"
+xfconf-query -c xfce4-keyboard-shortcuts -p "/commands/custom/<Primary>space" --create -t string -s "rofi -show drun" || true
+xfconf-query -c xfce4-keyboard-shortcuts -p "/commands/custom/Super_L" --create -t string -s "xfce4-popup-whiskermenu" || true
 
 echo ""
 echo "Installation complete. Please follow the manual notes for GUI settings."
