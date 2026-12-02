@@ -45,7 +45,7 @@ curl -fsSL https://raw.githubusercontent.com/fiyosa/xfce-theme/master/install_de
 ## Remove Temporary Folder
 
 ```sh
-rm -rf ~/TEMP_THEME /tmp/ulauncher_5.16.0_all.deb
+rm -rf ~/TEMP_THEME
 ```
 
 # Screenshots
@@ -56,3 +56,4 @@ rm -rf ~/TEMP_THEME /tmp/ulauncher_5.16.0_all.deb
 ![File Manager](img/img4.png)
 ![Show Fastfetch](img/img5.png)
 ![Show Btop](img/img6.png)
+![Show Tray](img/img7.png)

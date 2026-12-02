@@ -62,13 +62,27 @@ mv "$EXTRACT_DIR/wallpaper" ~/.local/share
 mv "$EXTRACT_DIR/start_menu_icons" ~/.local/share
 
 # ============================================
-# Install ulauncher
+# Install rofi launcher, ctrl+space
 # ============================================
-cp "$EXTRACT_DIR/packages/ulauncher_5.16.0_all.deb" /tmp
-sudo apt install -y /tmp/ulauncher_5.16.0_all.deb
+sudo apt install -y rofi fonts-noto-color-emoji
 
-mkdir -p ~/.config/ulauncher/user-themes
-mv "$EXTRACT_DIR/goxir-dark" "$EXTRACT_DIR/goxir-light" ~/.config/ulauncher/user-themes
+mkdir -p ~/.local/share/rofi
+rm -rf ~/.local/share/rofi/themes
+mv "$EXTRACT_DIR/rofi-themes-collection/themes" ~/.local/share/rofi/
+
+mkdir -p ~/.config/rofi
+cat > ~/.config/rofi/config.rasi <<EOF
+configuration {
+  modi: "drun,run,window";
+  show-icons: true;
+  display-drun: "🔍";
+  display-run: "🔍";
+  display-window: "🔍";
+}
+@theme "$HOME/.local/share/rofi/themes/rounded-blue-dark.rasi"
+EOF
+
+xfconf-query -c xfce4-keyboard-shortcuts -p "/commands/custom/<Primary>space" -n -t string -s "rofi -show drun"
 
 echo ""
 echo "Installation complete. Please follow the manual notes for GUI settings."
