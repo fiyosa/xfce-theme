@@ -4,9 +4,9 @@ sudo setcap cap_perfmon+ep "$(which intel_gpu_top)"
 
 mkdir -p ~/.config/xfce4/scripts
 
-mv system-monitor.sh ~/.config/xfce4/scripts/system-monitor.sh
+mv ./net-monitor.sh ./system-monitor.sh ./temp-monitor.sh ./workspace-monitor.sh ~/.config/xfce4/scripts/
 
-chmod +x ~/.config/xfce4/scripts/system-monitor.sh
+chmod +x ~/.config/xfce4/scripts/*.sh
 
 # manual setup GUI
 - right click on panel, select 'Panel Preferences...', select 'Items, then select 'Add'
