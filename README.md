@@ -36,12 +36,6 @@ curl -fsSL https://raw.githubusercontent.com/fiyosa/xfce-theme/master/install_de
 
 - Right click on Start Menu > Properties > Icon > click icon > Select Icon From (Image Files) > `~/.local/share/start_menu_icons/quad-grid.svg` > OK
 
-## Setup Ulauncher
-
-- Open search menu > open Ulauncher (this creates `~/.config/ulauncher` and the menubar icon)
-- left click icon ulauncher (bottom right) > Preferences > PREFERENCES > Color Theme > Goxir Dark
-- left click icon ulauncher (bottom right) > Preferences > PREFERENCES > Launch at Login > enable
-
 ## Remove Temporary Folder
 
 ```sh
