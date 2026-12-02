@@ -5,7 +5,7 @@
 # ============================================
 # CONFIG (edit values here only)
 # ============================================
-DUMMY_TEMP=50               # Fixed test value in Celsius. Empty = read the real sensor
+DUMMY_TEMP=                 # Fixed test value in Celsius. Empty = read the real sensor
 PAD_LEFT=2                  # Horizontal margin: spaces before the value
 PAD_RIGHT=2                 # Horizontal margin: spaces after the value
 FONT_FAMILY="monospace"     # Font name
